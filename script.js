@@ -1,7 +1,7 @@
 // Paste the published Google Forms URLs here when the forms are ready.
 const GOOGLE_FORM_URLS = {
-  team: "",
-  individual: "",
+  team: "https://docs.google.com/forms/d/e/1FAIpQLSeP2Z5IRztmoPWwCLX0RogUxdgqzCQ9Dgb6Oo-SqVRwvFz6Mg/viewform?usp=publish-editor",
+  individual: "https://docs.google.com/forms/d/e/1FAIpQLScR6jCHGV-32R0jXkFBdhrpUnixJ3hTtubbL8qB_XSJ1P8rbw/viewform?usp=dialog",
 };
 
 const eventStart = new Date("2027-04-10T09:00:00+03:00").getTime();
