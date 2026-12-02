@@ -11,16 +11,15 @@ const timeNodes = {
   minutes: document.querySelector('[data-time="minutes"]'),
   seconds: document.querySelector('[data-time="seconds"]'),
 };
-const countdownMessage = document.querySelector("#countdown-message");
 
 function updateCountdown() {
   const remaining = eventStart - Date.now();
 
   if (remaining <= 0) {
-    Object.values(timeNodes).forEach((node) => {
-      node.textContent = "00";
-    });
-    countdownMessage.textContent = "Etkinlik başladı!";
+    timeNodes.days.textContent = "000";
+    timeNodes.hours.textContent = "00";
+    timeNodes.minutes.textContent = "00";
+    timeNodes.seconds.textContent = "00";
     return;
   }
 

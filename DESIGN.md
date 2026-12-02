@@ -10,31 +10,32 @@
 
 ## Visual direction
 
-Editorial, thoughtful, and contemporary. The dark evergreen hero provides contrast for an expressive serif headline, while muted cream sections keep the long page calm and readable. The burgundy accent marks key actions and countdown details. The original reference's layout rhythm is adapted for this event; its logo, copy, and imagery are not reused.
+Editorial, high-contrast, and contemporary. Near-black surfaces frame the metallic background image, bright countdown, and crimson actions. The original reference's layout rhythm is adapted for this event; its logo, copy, and imagery are not reused.
 
 ## Color roles
 
 | Role | Color | Use |
 | --- | --- | --- |
-| Deep evergreen | `#2E3532` | Header, hero, footer, and primary application card |
-| Burgundy | `#8B2635` | Primary action, emphasis, and illustration |
-| Warm mist | `#E0E2DB` | Light page surface and text on dark surfaces |
-| Soft sage | `#D2D4C8` | Secondary surface and subtle detail |
+| Jet black | `#141115` | Page surfaces, header, hero, and footer |
+| Crimson | `#9E0031` | Primary actions and card accents |
+| Bright highlight | `#FF4770` | Countdown glow and high-contrast accents |
+| Pale green-white | `#F0F4EF` | Text and outlines on dark surfaces |
+| Near-black surface | `#201A20` | Application cards and subtle panels |
 
-These hex values are direct conversions of the RGB values in `COLOR-PALETTE.md`.
+The three base colors match the RGB values in `COLOR-PALETTE.md`.
 
 ## Type and layout
 
 - Display type uses a local serif stack (`Iowan Old Style`, `Baskerville`, `Palatino Linotype`, `Georgia`) for the hero, section titles, and application cards. Body and navigation use a system sans-serif stack. This is a proposed local-font implementation; the reference uses Manrope and Instrument Serif.
-- The hero uses a two-column composition on desktop: message and event date on the left, original abstract emblem and four-part countdown on the right. It collapses to a vertical layout on small screens.
-- Section labels are small, uppercase, and numbered. The About section is an editorial text pair with a soft-sage statement ribbon. Applications use two large cards for team and individual applicants.
+- The hero centers a large, luminous four-part countdown above actions to apply or explore the event, layered over `background.png`.
+- Section labels are small, uppercase, and numbered. The About section is an editorial text pair with a subtle dark statement ribbon. Applications use two dark cards for team and individual applicants and display the application window, 15 February–25 March 2027.
 - Spacing, sizing, and breakpoints in `styles.css` are implementation choices, not measurements extracted from the reference.
 
 ## Components and behavior
 
-- Navigation: sticky evergreen bar, concise links, and a collapsible mobile menu.
-- Buttons and links: burgundy primary call to action; visible keyboard focus and reduced-motion support.
-- Countdown: counts down to 10 April 2027 at 09:00 in Türkiye time (UTC+03:00).
+- Navigation: sticky near-black bar, concise links, and a collapsible mobile menu.
+- Buttons and links: crimson accents; visible keyboard focus and reduced-motion support.
+- Countdown: prominently displays days, hours, minutes, and seconds until 10 April 2027 at 09:00 in Türkiye time (UTC+03:00).
 - Application cards: team and individual forms are configured in `script.js`. They remain visibly unavailable until their Google Forms URLs are added.
 - Placeholder brand mark: original inline SVG in `logo.svg`; replace it with the supplied `logo.png` when available.
 
