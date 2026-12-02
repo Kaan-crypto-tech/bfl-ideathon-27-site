@@ -538,23 +538,53 @@ button:focus-visible {
 }
 
 .footer-main {
-  display: flex;
-  min-height: 142px;
+  display: grid;
+  min-height: 168px;
+  grid-template-columns: minmax(0, 1fr) auto auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+  gap: clamp(24px, 5vw, 72px);
   border-bottom: 1px solid rgb(240 244 239 / 18%);
 }
 
-.footer-main > p {
+.footer-brand-group > p {
   margin: 0;
+  padding-left: 54px;
   color: rgb(240 244 239 / 70%);
   font-family: var(--serif);
-  font-size: 19px;
+  font-size: 16px;
   font-style: italic;
 }
 
+.footer-contact {
+  display: grid;
+  gap: 12px;
+}
+
+.footer-contact a {
+  width: fit-content;
+  color: rgb(240 244 239 / 75%);
+  font-size: 11px;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.footer-contact a:hover {
+  color: var(--red-on-dark);
+}
+
+.footer-contact .footer-instagram,
+.footer-contact .footer-instagram:hover,
+.footer-contact .footer-instagram:focus-visible {
+  text-decoration: none;
+}
+
+.footer-instagram span {
+  margin-left: 5px;
+  color: var(--red-on-dark);
+}
+
 .footer-top {
+  justify-self: end;
   color: var(--paper);
   font-size: 10px;
   font-weight: 700;
@@ -569,11 +599,11 @@ button:focus-visible {
 
 .footer-bottom {
   display: flex;
-  min-height: 55px;
+  min-height: 60px;
   align-items: center;
   justify-content: space-between;
   color: rgb(240 244 239 / 52%);
-  font-size: 8px;
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.12em;
 }
@@ -777,26 +807,34 @@ button:focus-visible {
   }
 
   .footer-main {
-    min-height: 124px;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 12px;
-    padding-block: 22px;
+    min-height: auto;
+    grid-template-columns: 1fr auto;
+    gap: 24px 12px;
+    padding-block: 28px;
   }
 
-  .footer-main > p {
-    width: 100%;
-    order: 1;
-    font-size: 16px;
+  .footer-brand-group {
+    grid-column: 1 / -1;
+  }
+
+  .footer-brand-group > p {
+    padding-left: 50px;
+    font-size: 15px;
+  }
+
+  .footer-contact {
+    gap: 10px;
   }
 
   .footer-top {
+    align-self: end;
     font-size: 9px;
   }
 
   .footer-bottom {
     min-height: 49px;
-    font-size: 7px;
+    gap: 16px;
+    font-size: 8px;
   }
 }
 
